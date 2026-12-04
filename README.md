@@ -30,8 +30,8 @@ Matheus Farias Balthar · Oscar Jean Mario · Paul Nikolaus Becvar
   fails, and says so under the title.
 
 ## Run locally
-Tested with Python 3.12 and the versions pinned in `requirements.txt` (the same pandas, numpy and yfinance as
-the notebook's test run).
+Tested with Python 3.12, Streamlit 1.68, pandas 2.2.3, numpy 2.2.6 and yfinance 1.8.0 (the same pandas, numpy and
+yfinance as the notebook's test run). `requirements.txt` gives minimum versions, so the app installs on any recent Python.
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
@@ -46,7 +46,7 @@ streamlit run app.py
 ## Files
 - `app.py`: the Streamlit interface
 - `backtest.py`: data download, weights, trend filter, backtest and performance measures (same code as the notebook)
-- `requirements.txt`: dependencies, pinned to the tested versions
+- `requirements.txt`: dependencies (minimum versions)
 - `data/`: fallback snapshot of the API data
 - `.streamlit/config.toml`: theme colour
 
